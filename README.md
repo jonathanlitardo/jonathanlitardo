@@ -1,4 +1,4 @@
-<!-- PROFILE HEADER -->
+<!-- PROFILE HEADER
 <p align="center">
   <img src="./assets/Cloud-banner.jpg" alt="Jonathan Litardo Banner" width="100%">
 </p>
@@ -71,4 +71,73 @@ My work bridges **offensive security**, **cloud defense**, and **machine learnin
 
 ---
 
-⭐ *If you like my work, consider following me or starring one of my projects!*
+⭐ *If you like my work, consider following me or starring one of my projects!* -->
+
+<p align="center">
+  <img src="./assets/github-banner-readme.jpeg" alt="Jonathan Litardo — Cloud & AI Security Architecture" width="100%" />
+</p>
+
+
+# Jonathan Litardo
+
+**Cloud Security Architecture · AI & Agentic Security · Detection Engineering · Security Automation**
+
+Cybersecurity senior at BYU–Idaho focused on securing cloud infrastructure and production AI systems. My work centers on practical defense: architecting threat models for enterprise AI workflows, testing how autonomous agents behave when permissions and trust boundaries shift, and building automated detection and response pipelines that reduce real business risk.
+
+---
+
+### Focus Areas
+
+- **AI & Agentic Security:** LLM red teaming, prompt injection and indirect tool-abuse testing, permission boundary evaluation, and threat modeling for agentic workflows.
+- **Cloud & Infrastructure Security:** AWS security architecture, IAM least-privilege design, containerized workloads, and infrastructure-as-code security.
+- **Detection Engineering & Defense-in-Depth:** Network segmentation, firewall policy architecture, log analysis, SIEM correlation, and automated incident quarantine.
+- **Security Automation:** Building repeatable Python and workflow-driven tooling for cloud audit logging, alerting, and containment.
+
+---
+
+<!-- ### Featured Architecture & Labs
+
+> *Replace the `#` links below with your repository URLs as you publish or pin them.*
+
+| Project | Focus | Highlights |
+| :--- | :--- | :--- |
+| [**ClaimPilot — AI & Cloud Security Case Study**](#) | AI Security · Threat Modeling | End-to-end cloud and LLM security architecture and threat model for an insurance claims AI system, mapping trust boundaries, data exposure paths, and mitigations. |
+| [**Enterprise Defense-in-Depth Infrastructure Lab**](#) | Network · Detection · SOAR | Multi-segment enterprise environment using Palo Alto & FortiGate firewalls, Proxmox, Active Directory, Duo MFA, GlobalProtect VPN, Splunk, Security Onion, and an n8n/Docker automated IP quarantine workflow. |
+| [**AWS CloudTrail Detection & Alerting Pipeline**](#) | Cloud Security · Automation | Python-based CloudTrail log parser and alerting engine designed to surface anomalous IAM activity and high-risk API calls. |
+| [**Automated Cloud Deployment & CI/CD Lab**](#) | DevSecOps · IaC | Containerized application deployment pipeline built with Terraform, AWS EC2, Docker, and GitHub Actions. |
+
+--- -->
+
+### Technical Stack
+
+| Domain | Technologies & Tools |
+| :--- | :--- |
+| **Cloud & Infrastructure** | AWS · Terraform · Docker · Kubernetes · Proxmox · Linux |
+| **AI & AppSec** | Promptfoo · LangChain · LangGraph · Burp Suite · OWASP LLM Top 10 · Threat Modeling |
+| **Network & Detection** | Palo Alto Firewalls · FortiGate · Splunk · Security Onion · Suricata · Zeek · Wireshark |
+| **Languages & Automation** | Python · TypeScript · JavaScript · Bash · SQL · GitHub Actions · n8n |
+
+---
+
+### Background & Leadership
+
+- **Education:** B.S. in Cybersecurity (Minor in IT Fundamentals, Focus in Cloud Computing & AI), BYU–Idaho *(Expected December 2027)*
+- **Certifications:** CompTIA Security+ & TCM Security PSAA
+- **Leadership & Teaching:** Leadership Team, BYU–Idaho Cybersecurity Society · Online Teaching Assistant
+
+<!-- --- -->
+
+<!-- ### Connect
+
+- **Email:** [contact@jonathanlitardo.com](mailto:contact@jonathanlitardo.com)
+- **LinkedIn:** [linkedin.com/in/jonathan-litardo](https://www.linkedin.com/in/jonathan-litardo)
+- **Hugging Face:** [huggingface.co/jonathanlitardo](https://huggingface.co/jonathanlitardo)
+- **X:** [x.com/jslitardo](https://x.com/jslitardo)
+- **YouTube:** [youtube.com/@jonathan-litardo](https://www.youtube.com/@jonathan-litardo) -->
+<!-- Uncomment once live: - **Website & Write-ups:** [jonathanlitardo.com](https://jonathanlitardo.com) -->
+
+---
+
+**Connect:** [contact@jonathanlitardo.com](mailto:contact@jonathanlitardo.com) · [LinkedIn](https://www.linkedin.com/in/jonathan-litardo) · [Hugging Face](https://huggingface.co/jonathanlitardo) · [X](https://x.com/jslitardo) · [YouTube](https://www.youtube.com/@jonathan-litardo)
+
+---
