@@ -77,11 +77,6 @@ My work bridges **offensive security**, **cloud defense**, and **machine learnin
   <img src="./assets/github-banner-readme.jpeg" alt="Jonathan Litardo — Cloud & AI Security Architecture" width="100%" />
 </p>
 
-
-# Jonathan Litardo
-
-**Cloud Security Architecture · AI & Agentic Security · Detection Engineering · Security Automation**
-
 Cybersecurity senior at BYU–Idaho focused on securing cloud infrastructure and production AI systems. My work centers on practical defense: architecting threat models for enterprise AI workflows, testing how autonomous agents behave when permissions and trust boundaries shift, and building automated detection and response pipelines that reduce real business risk.
 
 ---
